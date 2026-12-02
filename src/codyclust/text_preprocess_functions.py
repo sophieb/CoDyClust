@@ -11,6 +11,11 @@ from nltk.stem import SnowballStemmer
 import regex as re
 import emoji
 
+# The NLTK resources 'punkt' and 'stopwords' are required by the functions
+# `get_terms` but are not installed by default.
+# Please run the following to download it :
+# > python -m nltk.downloader punkt stopwords
+
 # Function removed because not used: extract_urls, unshorten_url and get_expanded_urls
 # Now in this file: "C:\Users\Sophie\Dropbox\MesDossiers\ProjetDoctorat\CodePython\ResultsDuringCodeDevelopment\
 #                    Refactoring\RemovedFilesAndFunctions\removed_functions.py"

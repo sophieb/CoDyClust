@@ -4,9 +4,7 @@ Constrained dynamic clustering for microblog streams
         
 ## Installation
 
-```bash
-pip install codyclust
-```
+ToDo: Add installation instructions here 
 
 The NLTK resources 'punkt' and 'stopwords' are required by the functions 
 `get_terms` but are not installed by default. 
@@ -52,8 +50,7 @@ ToDo: Add code example here
 
 ## Acknowledgments
 
-This code was developed primarily during Mitacs Accelerate internships in partnership
-with Thales Canada.
+This code was developed primarily during Mitacs Accelerate internships in partnership with Thales Canada.
 
 ## Citing CoDyclust
 
@@ -63,7 +60,7 @@ If you use CoDyClust in your work, please cite:
 
 ```bibtex
 @article{codyclust2026,
-  title   = {{CoDyClust}: A {Python} Constrained Dynamic Clustering for Microblog Streams},
+  title   = {{CoDyClust}: {C}onstrained Dynamic Clustering for Microblog Streams},
   author  = {Baillargeon, S. and Duchesne, T. and Gagné, C. and Hallé, S.},
   journal = {In preparation},
   year    = {2026}
