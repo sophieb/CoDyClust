@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "CoDyClust"
+version = "0.1.0"
+authors = [
+  { name="Sophie Baillargeon", email="sophie.baillargeon@mat.ulaval.ca" },
+]
+description = "CoDyClust: Constrained dynamic clustering for microblog streams"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "scikit-learn>=1.9.1",
+    "nltk>=3.10.4",
+    "regex>=2026.11.19",
+    "emoji>=2.16.0",
+]
+keywords = ["data stream clustering", "incremental clustering", "constrained clustering", "microblog data"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
